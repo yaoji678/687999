@@ -6,7 +6,7 @@ from urllib.parse import quote
 ROOT = Path(__file__).resolve().parent
 SITE = ROOT / "_site"
 BASE_URL = "https://yaoji678.github.io/687999/"
-LIMIT = 10
+LIMIT = 5000
 
 SITE.mkdir(exist_ok=True)
 
